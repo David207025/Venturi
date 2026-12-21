@@ -11607,6 +11607,44 @@
 		(layer "Edge.Cuts")
 		(uuid "d8f0988a-9ef0-40b1-8b30-0dcf3a04742a")
 	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
+		(uuid "7bf76d4b-25c4-4727-87f9-c50dba12cc74")
+		(pts
+			(xy 144.272 53.594) (xy 160.528 53.594)
+		)
+		(height -1.554)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "16.256"
+			(at 152.4 50.89 0)
+			(layer "User.1")
+			(uuid "7bf76d4b-25c4-4727-87f9-c50dba12cc74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
 	(segment
 		(start 92.833436 64.095)
 		(end 80.257 64.095)

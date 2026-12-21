@@ -1,4 +1,5 @@
 {
     "tinymist.outputPath": "$root/Documentation/Venturi-Diplomarbeit/out/$name",
-    "tinymist.exportPdf": "onSave"
+    "tinymist.exportPdf": "onSave",
+    "cmake.sourceDirectory": "/Users/davidvacaroiu/Documents/_School_/Maturaprojekt/Venturi/Software/venturi-main",
 }
