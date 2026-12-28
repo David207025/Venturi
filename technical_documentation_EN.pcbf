@@ -1,0 +1,280 @@
+{
+  "$schema": "file:///Users/davidvacaroiu/.pcb-forge/templates/generated/htl.schema.json",
+  "global_fields": {
+    "betreuer": "SteK",
+    "date": "Dec 2026",
+    "document_status": "Prototype",
+    "gepr": "VacD",
+    "gez": "VacD",
+    "id_nr": "5AHEL",
+    "lang": "EN",
+    "material": "",
+    "name": "David Vacaroiu, Valerie Niederreiter",
+    "revision": "1",
+    "scale": "1:1",
+    "share": "SteK",
+    "subtitle": "",
+    "title": "Venturi",
+    "tolerance": "",
+    "version": "1.0"
+  },
+  "pages": [
+    {
+      "content": "sch",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "local_fields": {
+        "document_title": "Page 1",
+        "document_type": "Main PCB Schematic",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_MainPCB/Venturi_MainPCB.kicad_sch",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 2",
+        "document_type": "Main PCB Outline",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_MainPCB/Venturi_MainPCB.kicad_pcb;Edge.Cuts",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 3",
+        "document_type": "Main PCB Layout Top",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_MainPCB/Venturi_MainPCB.kicad_pcb;Edge.Cuts, F.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white",
+        "--mirror"
+      ],
+      "local_fields": {
+        "document_title": "Page 4",
+        "document_type": "Main PCB Layout Bot",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_MainPCB/Venturi_MainPCB.kicad_pcb;Edge.Cuts, B.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 5",
+        "document_type": "Main PCB Placement Top",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_MainPCB/Venturi_MainPCB.kicad_pcb;Edge.Cuts, F.Silkscreen, F.Fab",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white",
+        "--mirror"
+      ],
+      "local_fields": {
+        "document_title": "Page 6",
+        "document_type": "Main PCB Placement Bot",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_MainPCB/Venturi_MainPCB.kicad_pcb;Edge.Cuts, B.Silkscreen, B.Fab",
+      "schema": "default"
+    },
+
+
+
+
+
+
+    {
+      "content": "sch",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "local_fields": {
+        "document_title": "Page 7",
+        "document_type": "Sensor PCB Schematic",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_sch",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 8",
+        "document_type": "Sensor PCB Outline",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 9",
+        "document_type": "Sensor PCB Layout Top",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts, F.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 10",
+        "document_type": "Sensor PCB Layout In 1",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts, In1.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 11",
+        "document_type": "Sensor PCB Layout In 2",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts, In2.Cu",
+      "schema": "default"
+    },
+    
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white",
+        "--mirror"
+      ],
+      "local_fields": {
+        "document_title": "Page 12",
+        "document_type": "Sensor PCB Layout Bot",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts, B.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 13",
+        "document_type": "Sensor PCB Placement Top",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts, F.Silkscreen, F.Fab",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": true,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white",
+        "--mirror"
+      ],
+      "local_fields": {
+        "document_title": "Page 14",
+        "document_type": "Sensor PCB Placement Bot",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/Venturi_SensorPCB/Venturi_SensorPCB.kicad_pcb;Edge.Cuts, B.Silkscreen, B.Fab",
+      "schema": "default"
+    }
+  ]
+}

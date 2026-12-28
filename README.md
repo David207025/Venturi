@@ -41,3 +41,9 @@ As mentioned above, both sensing units are connected over split SPI lanes, allow
 
 ## Important note:
 Current commit does not contain any final software, as the project is currently in the hardware development phase.
+
+---
+
+## 📜 PCB Documentation
+
+For a detailed PCB documentation (Schematic, Layout, part placement, etc.) see the [technical documentation](technical_documentation_EN.pdf).
